@@ -1,0 +1,33 @@
+## Getting Started
+Download one of the versions below and include it in your project.  
+[Full Source](#) | [Minified](#)  
+  
+OR Install using NPM:  
+`npm i RandomContentGenerator`
+
+### Basic Usage  
+
+First, you will have to a schema.  
+Schema tells RCG how to generate content, simple as that.  
+Here is an example of a very basic schema:  
+```json
+    {
+
+        "fields": {
+            "creatureName": ["Dragon", "Troll", "Lich"],
+            "type": ["fire", "water", "earth"],
+            "effect": ["Increased move speed", "Increased attack speed", "Increased health"]
+        }
+    }
+```
+
+You can choose how you store this schema (object / JSON file).  
+Next, you just create a new instance of ContentGenerator and call build();
+
+```javascript
+let gen = new ContentGenerator(exampleSchema);
+console.log(gen.build());
+```  
+  
+Here we've used a very simple schema which basically picks something at random.   
+For more advanced content, see the Schemas section and the Parsers section.
