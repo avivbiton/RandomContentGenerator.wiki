@@ -2,7 +2,8 @@
 Download one of the versions below and include it in your project.  
 [Minified](#) (SOON, For now just include the full source) 
   
-OR Install using NPM:  
+OR Install using NPM: (Recommended)  
+  
 `npm i randomcontentgenerator`
 
 ### Basic Usage  
