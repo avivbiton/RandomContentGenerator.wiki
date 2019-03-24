@@ -8,4 +8,5 @@
  "max": number
 }
 ```
+* **Results:** A number between the min and max (exclusive)
 * **Additional Notes:** N/A
