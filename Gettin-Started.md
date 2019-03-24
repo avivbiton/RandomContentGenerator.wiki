@@ -1,9 +1,9 @@
 ## Getting Started
 Download one of the versions below and include it in your project.  
-[Minified](#)  
+[Minified](#) (SOON, For now just include the full source) 
   
 OR Install using NPM:  
-`npm i RandomContentGenerator`
+`npm i RandomContentGenerator` (NOT YET AVAILABLE ON NPM DO NOT USE)
 
 ### Basic Usage  
 
