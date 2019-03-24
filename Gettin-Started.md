@@ -1,6 +1,6 @@
 ## Getting Started
 Download one of the versions below and include it in your project.  
-[Full Source](#) | [Minified](#)  
+[Minified](#)  
   
 OR Install using NPM:  
 `npm i RandomContentGenerator`
@@ -30,4 +30,4 @@ console.log(gen.build());
 ```  
   
 Here we've used a very simple schema which basically picks something at random.   
-For more advanced content, see the Schemas section and the Parsers section.
+To start making Schemas and understanding the library see [Creating and understanding Schemas and Parsers](https://github.com/avivbiton/RandomContentGenerator/wiki/Creating-and-understanding-Schemas-and-Parsers)
