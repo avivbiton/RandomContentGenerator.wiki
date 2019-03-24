@@ -3,7 +3,7 @@ Download one of the versions below and include it in your project.
 [Minified](#) (SOON, For now just include the full source) 
   
 OR Install using NPM:  
-`npm i RandomContentGenerator` (NOT YET AVAILABLE ON NPM DO NOT USE)
+`npm i random-content-generator`
 
 ### Basic Usage  
 
