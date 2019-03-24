@@ -197,3 +197,8 @@ We are actually using two MinMaxParsers, one for the damage and one for card dra
 Using two MinMaxParsers is just my choice, I could use only one, but I've decided to use two to get a more realistic result.
 
 
+### Global Properties
+TODO: FINISH THIS SECTION  
+  
+
+
