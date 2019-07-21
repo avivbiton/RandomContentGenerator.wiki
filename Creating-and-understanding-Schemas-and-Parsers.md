@@ -115,7 +115,7 @@ First, let's convert our basic Parser to use an object instead of an array:
 	}
 }
 ```  
-What we did here, instead of giving the field "cardName" an array directly, we gave it an object the basic parser can read. Now, let's add another property to the object called "properties".  
+What we did here, instead of giving the field "cardName" an array directly, we gave it an object the basic parser can read. Now, let's add another field to the object called "properties".  
 ```json
 {
 	"fields": {
@@ -198,7 +198,61 @@ Using two MinMaxParsers is just my choice, I could use only one, but I've decide
 
 
 ### Global Properties
-TODO: FINISH THIS SECTION  
-  
+Global Properties allows you to use the generated text across your entire schema.  
+This is usually useful when you have a certain theme you need to stick with.  
+There isn't much difference between regular properties besides the way we prefix them.  
+In order to use the global property in your schema, you first need to define a field called "globalProperties"  
+The field accepts an array of parsers.  
+To inject one of the fields into your text, use the prefix ```@g{index}``` (replace index with the ID of the property)  
+
+```json
+{
+    "fields": {
+        "cardName": {
+            "text": [
+                "@{0} @g{0} Spell!",
+                "@{0} @g{0} Monster",
+                "@{0} @g{0} Card"
+            ],
+            "properties": [
+                [
+                    "Awesome",
+                    "Weak"
+                ]
+            ]
+        },
+        "Description": {
+            "text": [
+                "Deal @{0} @g{0} damage opponent.",
+                "Draw @{1} cards.",
+                "Heal @{0} health."
+            ],
+            "properties": [
+                {
+                    "min": 20,
+                    "max": 51
+                },
+                {
+                    "min": 1,
+                    "max": 6
+                }
+            ]
+        },
+        "Cost": {
+            "min": 0,
+            "max": 11
+        }
+    },
+    "globalProperties": [
+        [
+            "Fire",
+            "Frost",
+            "Earth"
+        ]
+    ]
+}
+```
+Here we've added one global property which uses a basic parser. It will pick one of the three at the start of the process and it will not change. Now every time we add the prefix ```@g{0}``` it will be either Fire, Frost or Earth but if we use it again throughout the schema it will remain the same value as before as the Parser will only kick once and the value will be saved. In other words, the value will only change when we call build() on the schema a second time.
+
 
 
