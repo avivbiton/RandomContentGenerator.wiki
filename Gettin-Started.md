@@ -38,6 +38,7 @@ Here is an example of a very basic schema:
                 "Increased health"
             ]
         }
+    ]
 }
 ```
 
