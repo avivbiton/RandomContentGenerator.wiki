@@ -12,14 +12,33 @@ First, you will have to a schema.
 Schema tells RCG how to generate content, simple as that.  
 Here is an example of a very basic schema:  
 ```json
-    {
-
-        "fields": {
-            "creatureName": ["Dragon", "Troll", "Lich"],
-            "type": ["fire", "water", "earth"],
-            "effect": ["Increased move speed", "Increased attack speed", "Increased health"]
+{
+    "fields": [
+        {
+            "name": "creatureName",
+            "data": [
+                "Dragon",
+                "Troll",
+                "Lich"
+            ]
+        },
+        {
+            "name": "Type",
+            "data": [
+                "fire",
+                "water",
+                "earth"
+            ]
+        },
+        {
+            "name": "Effect",
+            "data": [
+                "Increased move speed",
+                "Increased attack speed",
+                "Increased health"
+            ]
         }
-    }
+}
 ```
 
 You can choose how you store this schema (object / JSON file).  
