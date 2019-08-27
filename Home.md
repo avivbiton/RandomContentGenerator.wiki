@@ -3,10 +3,6 @@
 2. [Creating and Understanding Schemas and Parsers](https://github.com/avivbiton/RandomContentGenerator/wiki/Creating-and-understanding-Schemas-and-Parsers)
 3. [Parsers Docs](https://github.com/avivbiton/RandomContentGenerator/wiki/Parsers)
 
-# 0.3 Update:
-With the new update, the docs are currently outdated.  
-Please be patient until I update them.
-
 # Random Content Generator (RCG)  
 RCG is a simple and customizable random content generator.   
 Feeding it a schema and it will output a (random) content, based on the values defined inside the schema.  
