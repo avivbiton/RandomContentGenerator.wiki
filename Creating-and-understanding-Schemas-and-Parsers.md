@@ -199,27 +199,32 @@ Let's improve our schema by adding properties to the Description field.
                     "@{0} Card"
                 ],
                 "properties": [
-                    ["Awesome", "Weak"]
+                    [
+                        "Awesome",
+                        "Weak"
+                    ]
                 ]
             }
         },
         {
             "name": "Description",
-            "data": [
-                "Deal @{0} damage to the opponent",
-                "Draw @{1} Cards",
-                "Heal @{0} health"
-            ],
-            "properties": [
-                {
-                    "min": 20,
-                    "max": 51
-                },
-                {
-                    "min": 1,
-                    "max": 6
-                }
-            ]
+            "data": {
+                "text": [
+                    "Deal @{0} damage to the opponent",
+                    "Draw @{1} Cards",
+                    "Heal @{0} health"
+                ],
+                "properties": [
+                    {
+                        "min": 20,
+                        "max": 51
+                    },
+                    {
+                        "min": 1,
+                        "max": 6
+                    }
+                ]
+            }
         },
         {
             "name": "Cost",
@@ -256,27 +261,32 @@ To inject one of the fields into your text, use the prefix ```@g{index}``` (repl
                     "@{0} @g{0} Card"
                 ],
                 "properties": [
-                    ["Awesome", "Weak"]
+                    [
+                        "Awesome",
+                        "Weak"
+                    ]
                 ]
             }
         },
         {
             "name": "Description",
-            "data": [
-                "Deal @{0} @g{0} damage to the opponent",
-                "Draw @{1} Cards",
-                "Heal @{0} health"
-            ],
-            "properties": [
-                {
-                    "min": 20,
-                    "max": 51
-                },
-                {
-                    "min": 1,
-                    "max": 6
-                }
-            ]
+            "data": {
+                "text": [
+                    "Deal @{0} @g{0} damage to the opponent",
+                    "Draw @{1} Cards",
+                    "Heal @{0} health"
+                ],
+                "properties": [
+                    {
+                        "min": 20,
+                        "max": 51
+                    },
+                    {
+                        "min": 1,
+                        "max": 6
+                    }
+                ]
+            }
         },
         {
             "name": "Cost",
@@ -298,6 +308,10 @@ To inject one of the fields into your text, use the prefix ```@g{index}``` (repl
 Here we've added one global property which uses a basic parser. It will pick one of the three at the start of the process and it will not change. Now every time we add the prefix ```@g{0}``` it will be either Fire, Frost or Earth but if we use it again throughout the schema it will remain the same value as before as the Parser will only kick once and the value will be saved.
 Example results:  
 ```json
-  {"Creature Name":"Earth Dragon","Attack":"7","Description":"Deal bonus 129 Earth damage while attacking. Immune to Earth damage."}
+{
+    "Creature Name": "Earth Dragon",
+    "Attack": "7",
+    "Description": "Deal bonus 129 Earth damage while attacking. Immune to Earth damage."
+}
 ```
 
